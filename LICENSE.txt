@@ -1,0 +1,36 @@
+STAR FORT
+Copyright (C) 2026 NEZIPOP
+
+---------------------------------------------------------------
+配布について(日本語)
+---------------------------------------------------------------
+
+1. このソフト(STARFORT_V100.MZT・STARFORT_V100.wav と説明書)は
+   フリーウェアです。
+   無料で遊べます。
+2. MZT・WAV ファイルと説明書を改変せずに、そのまま配るのであれば、
+   再配布は自由です。
+3. 営利目的での配布(販売、雑誌の付録など)は、作者にご相談ください。
+4. このソフトを使って生じたどのような損害にも、作者は責任を負いません。
+5. このソフトは Claude などの AI を使って制作しました。
+6. MZ-700 はシャープ株式会社の商標です。
+
+連絡先: このリポジトリの Issues
+
+---------------------------------------------------------------
+Terms of distribution (English)
+---------------------------------------------------------------
+
+1. This software (STARFORT_V100.MZT, STARFORT_V100.wav and the manual)
+   is freeware.
+   It is free to play.
+2. You may redistribute it freely, as long as the MZT and WAV files
+   and the manual are passed on unchanged.
+3. For commercial distribution (sale, magazine cover disks, etc.),
+   please contact the author first.
+4. The author accepts no responsibility for any damage arising from the
+   use of this software.
+5. This software was made with the help of AI, including Claude.
+6. MZ-700 is a trademark of Sharp Corporation.
+
+Contact: this repository's Issues
