@@ -1,3 +1,5 @@
+**日本語** | [English](README.en.md)
+
 # STAR FORT
 
 **シャープ MZ-700 用 横スクロールシューティング**  ·  Ver 1.00  ·  (C) 2026 NEZIPOP powered by Claude
@@ -12,6 +14,8 @@
 - 一撃で終わらないシールド制と、撃ち続けると減るエネルギー
 - 面ごとに違う BGM と、8253 で和音を鳴らすジングル
 - AM7J ジョイスティック対応
+
+ブラウザでも遊べます: [MZ-2K Player の STAR FORT](https://nezipop.github.io/mzplayer/#starfort)
 
 | 1 面 キョウコク | 2 面 ショウワクセイタイ |
 |---|---|
