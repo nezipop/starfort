@@ -80,8 +80,8 @@ Download `STARFORT_V100.zip` from [Releases](../../releases/latest).
 
 - **Shield** (the upper bar at the bottom of the screen): it goes down when you run into an enemy, are hit by an enemy bullet, or run into the terrain. The game is over when it reaches 0. After a hit you are invincible for a short time.
 - **Energy** (the lower bar): it goes down with every shot. When it runs out you cannot shoot, but the game is not over. It recovers faster when you stop firing. Missiles do not use energy.
-- Shooting down a whole formation (5 enemies) restores some shield and energy.
-- Clearing a stage restores some shield and fills the energy.
+- Shooting down a whole formation (5 enemies) restores shield and energy.
+- Clearing a stage restores the shield and fills the energy.
 
 ## Score
 
