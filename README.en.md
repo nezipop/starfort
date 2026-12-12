@@ -17,6 +17,8 @@ Fly alone into the galactic fortress "STAR FORT" and destroy its core. This is a
 
 You can also try it in a web browser: [STAR FORT on MZ-2K Player](https://nezipop.github.io/mzplayer/#starfort).
 
+There is also a version for the Sharp MZ-80K: [MZ-80K version](#mz-80k-version)
+
 | Stage 1: KYOUKOKU (canyon) | Stage 2: SHOUWAKUSEITAI (asteroid belt) |
 |---|---|
 | ![Stage 1](images/stage1.png) | ![Stage 2](images/stage2.png) |
@@ -118,6 +120,35 @@ Get through the crusher section, where the upper and lower walls close and open,
 - The high score is not saved.
 - It has not been tested on a PAL MZ-700 (50 frames per second).
 - Sound is a single voice from the built-in speaker, and the tone of the BGM may differ between models and individual machines.
+
+## MZ-80K version
+
+**STAR FORT for MZ-80K** Ver 1.00 is a port of the MZ-700 version to the MZ-80K. It is monochrome and runs at about 2/3 of the MZ-700 speed, so it never slows down. Boss HP is 2/3 of the MZ-700 version. Press 2 on the title screen to switch the scene music between CHORD (three voices) and SINGLE (melody only).
+
+| Title | Stage 1 |
+|---|---|
+| ![Title (MZ-80K)](images/title_80k.png) | ![Stage 1 (MZ-80K)](images/stage1_80k.png) |
+| **Stage 3 (press)** | **Final boss** |
+| ![Stage 3 (MZ-80K)](images/stage3_press_80k.png) | ![Final boss (MZ-80K)](images/boss3_80k.png) |
+
+Download `STARFORT80K_V100.zip` from [Releases](../../releases). It contains the MZT, a WAV for loading from tape, the manual (`README_JP.txt`, Japanese) and `LICENSE.txt`. Load it with `LOAD` on the monitor (SP-1002); it starts automatically.
+
+| Action | Keys |
+|---|---|
+| Move | W A S D / I J K L / cursor keys |
+| Shot | SPACE / Z |
+| Missile direction | N / C / X |
+| Sound select (title screen) | 2 |
+
+### If you have a real MZ-80K
+
+The MZ-80K version has only been tested on emulators and a simulator. If you run it on real hardware, please report in [Issues](../../issues). We especially want to know:
+
+1. Whether the characters (dither patterns, the boss core's ● ○, and so on) look as intended
+2. Whether noise appears on the screen during the stage briefing when the music is set to CHORD
+3. Whether the CHORD music sounds like three overlapping notes, and whether the pitch is right
+
+Your model, how you loaded the game, and photos, videos or recordings are very helpful.
 
 ## Distribution
 
