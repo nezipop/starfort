@@ -123,7 +123,7 @@ Get through the crusher section, where the upper and lower walls close and open,
 
 ## MZ-80K version
 
-**STAR FORT for MZ-80K** Ver 1.00 is a port of the MZ-700 version to the MZ-80K. It is monochrome and runs at about 2/3 of the MZ-700 speed, so it never slows down. Boss HP is 2/3 of the MZ-700 version. Press 2 on the title screen to switch the scene music between CHORD (three voices) and SINGLE (melody only).
+**STAR FORT for MZ-80K** Ver 1.01 is a port of the MZ-700 version to the MZ-80K. It is monochrome and runs at about 2/3 of the MZ-700 speed, so it never slows down. Boss HP is 2/3 of the MZ-700 version. Press 2 on the title screen to switch the scene music between CHORD (three voices) and SINGLE (melody only).
 
 | Title | Stage 1 |
 |---|---|
@@ -131,7 +131,7 @@ Get through the crusher section, where the upper and lower walls close and open,
 | **Stage 3 (press)** | **Final boss** |
 | ![Stage 3 (MZ-80K)](images/stage3_press_80k.png) | ![Final boss (MZ-80K)](images/boss3_80k.png) |
 
-Download `STARFORT80K_V100.zip` from [Releases](../../releases). It contains the MZT, a WAV for loading from tape, the manual (`README_JP.txt`, Japanese) and `LICENSE.txt`. Load it with `LOAD` on the monitor (SP-1002); it starts automatically.
+Download `STARFORT80K_V101.zip` from [Releases](../../releases). It contains the MZT, a WAV for loading from tape, the manual (`README_JP.txt`, Japanese) and `LICENSE.txt`. Load it with `LOAD` on the monitor (SP-1002); it starts automatically.
 
 | Action | Keys |
 |---|---|
